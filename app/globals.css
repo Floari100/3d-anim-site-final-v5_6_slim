@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg: #0B0F14; }
+html, body { height: 100%; }
+body { @apply bg-[#0B0F14] text-gray-200 antialiased; }
+
+.container { @apply mx-auto max-w-6xl px-4; }
+.card { @apply rounded-lg border border-white/10 bg-white/5 backdrop-blur p-6 shadow; }
+.input { @apply w-full rounded-md border border-white/10 bg-white/5 px-4 py-2 text-gray-100 placeholder-gray-400 outline-none focus:ring-2 focus:ring-cyan-400; }
+.label { @apply text-sm text-gray-300 mb-1 block; }
+.button { @apply inline-flex items-center justify-center rounded-md px-4 py-2 font-medium bg-cyan-500 hover:bg-cyan-400 text-gray-900 transition; }
+.button-secondary { @apply inline-flex items-center justify-center rounded-md px-4 py-2 font-medium bg-white/10 hover:bg-white/20 text-gray-100 transition; }
+.badge { @apply inline-flex items-center gap-2 rounded-md border border-white/10 bg-white/10 px-3 py-1 text-xs; }
+
+.full-bleed { width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; }
+.clip { @apply aspect-square bg-white/10 grid place-items-center text-gray-400 mb-8 md:mb-12; }
+.clip > video, .clip > img { width: 100%; height: 100%; object-fit: cover; }
+
+.hero-title { letter-spacing: -0.02em; }

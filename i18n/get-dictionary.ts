@@ -1,0 +1,1 @@
+import 'server-only'; import { Locale } from './locales'; export async function getDictionary(locale: Locale){ const dict = await import(`../messages/${locale}.json`).then(m=>m.default); return dict as any; }

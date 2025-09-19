@@ -1,0 +1,189 @@
+{
+  "deliverableNames": {
+    "mp4": "MP4 (H.264)",
+    "prores": "ProRes",
+    "alpha": "Mit Alpha",
+    "stills": "Stills"
+  },
+  "nav": {
+    "home": "Startseite",
+    "services": "Leistungen",
+    "work": "Portfolio",
+    "contact": "Kontakt",
+    "quote": "Projekt anfragen"
+  },
+  "hero": {
+    "title": "Visual Effects & 3D Animation",
+    "subtitle": "Cinematic 3D für Marken, Produkte und Creator – präzise Timelines, transparente Preise, saubere Übergaben. Von Konzept & Styleframes bis zum finalen Render."
+  },
+  "cta": {
+    "quote": "Unverbindliches Angebot",
+    "portfolio": "Portfolio"
+  },
+  "final": {
+    "title": "Bereit für dein Projekt?",
+    "text": "Schick mir kurz dein Ziel und ein, zwei Referenzen – im Quote-Wizard siehst du sofort eine Preisrange. Ich melde mich mit einer konkreten Einschätzung und next steps."
+  },
+  "stripes": {
+    "s1": {
+      "title": "Schwerpunkte",
+      "b1": "Compositing|Roto/Paint, Keying, Matchmove, CG-Integration",
+      "b2": "Animation|2D/3D Animation, Motion Design, Explainers",
+      "b3": "Rendering & Lighting|Look Dev, Lighting TD, Shot-Finishing"
+    },
+    "s2": {
+      "title": "Produktdemos",
+      "b1": "E-Commerce & Launch Visuals|Produkte fotorealistisch begreifbar machen",
+      "b2": "Logo-Reveals|Klar, prägnant, markenkonform in 6–12 Sekunden",
+      "b3": "Social Cutdowns|Square/Vertical, Untertitel, Snippets"
+    },
+    "s3": {
+      "title": "Workflow",
+      "b1": "Kickoff & Script|Ziele, Zielgruppe, Tonalität, Assets",
+      "b2": "Styleframes & Animatic|Freigaben, Iterationen klar begrenzt",
+      "b3": "Production & Delivery|Sound, Formate, saubere Übergabe"
+    }
+  },
+  "quotePage": {
+    "title": "Projekt anfragen",
+    "subtitle": "Beantworte ein paar Fragen – ich melde mich mit einer Einschätzung und nächsten Schritten."
+  },
+  "qw": {
+    "steps": [
+      "Projekt",
+      "Details",
+      "Kontakt",
+      "Übersicht"
+    ],
+    "labels": {
+      "useCase": "Zweck / Use Case",
+      "duration": "Laufzeit (Sekunden)",
+      "complexity": "Komplexität",
+      "deadline": "Deadline (Wochen)",
+      "hasVoiceOver": "Voice-over gewünscht?",
+      "includeMusic": "Musik hinzufügen?",
+      "deliverables": "Deliverables / Formate",
+      "references": "Referenzen (Links, Moodboard) – optional",
+      "name": "Name",
+      "email": "E-Mail",
+      "company": "Firma (optional)",
+      "message": "Nachricht (optional)"
+    },
+    "booleans": {
+      "yes": "Ja",
+      "no": "Nein"
+    },
+    "useCases": {
+      "product_demo": "Produktdemo",
+      "logo_reveal": "Logo-Reveal",
+      "explainer": "Erklärvideo",
+      "ad": "Werbespot",
+      "other": "Sonstiges"
+    },
+    "complexities": {
+      "basic": "Basic",
+      "advanced": "Advanced",
+      "cinematic": "Cinematic"
+    },
+    "buttons": {
+      "back": "Zurück",
+      "next": "Weiter",
+      "send": "Anfrage senden"
+    },
+    "estimate": {
+      "label": "Schätzung",
+      "note": "inkl. Rush-Faktoren & Extras · unverbindlich",
+      "currency": "CHF"
+    },
+    "summary": {
+      "check": "Bitte kurz prüfen – danach kannst du senden.",
+      "project": "Projekt",
+      "contact": "Kontakt",
+      "formats": "Formate"
+    }
+  },
+  "servicesPage": {
+    "title": "Leistungen",
+    "intro": "Von der Idee bis zum finalen Render: 3D-Animationen für Marken, Produkte und Creator.",
+    "cards": [
+      {
+        "title": "Produkt­demo",
+        "bullets": [
+          "Modeling/Material",
+          "Beleuchtung/Render",
+          "Schnitt & Branding"
+        ]
+      },
+      {
+        "title": "Erklärvideo",
+        "bullets": [
+          "Storyboard & Script",
+          "Styleframes/Animatic",
+          "VO & Musik"
+        ]
+      },
+      {
+        "title": "Logo-Reveal",
+        "bullets": [
+          "Simulation/FX",
+          "Sound Design",
+          "Diverse Formate"
+        ]
+      },
+      {
+        "title": "Social Cutdowns",
+        "bullets": [
+          "Square/Vertical",
+          "Captions/Untertitel",
+          "Optimierte Längen"
+        ]
+      },
+      {
+        "title": "Event-Intro",
+        "bullets": [
+          "Opener/Outro",
+          "Branding",
+          "Audio-Sync"
+        ]
+      },
+      {
+        "title": "3D-Exploded Views",
+        "bullets": [
+          "Teardown Sequenzen",
+          "Beschriftungen",
+          "Tech Look"
+        ]
+      }
+    ]
+  },
+  "workPage": {
+    "title": "Portfolio",
+    "intro": "Eine Auswahl aktueller Arbeiten. Auf Wunsch sende ich weitere Beispiele passgenau zu deinem Projekt."
+  },
+  "contactPage": {
+    "title": "Kontakt",
+    "intro": "Schreib mir kurz dein Ziel – ich antworte in der Regel innerhalb von 24 Stunden.",
+    "emailNote": "Bis das Formular angebunden ist: you@domain.com"
+  },
+  "contactForm": {
+    "fields": {
+      "name": "Name",
+      "company": "Firma",
+      "message": "Nachricht",
+      "email": "E‑Mail"
+    },
+    "placeholders": {
+      "name": "Max Mustermann",
+      "company": "Beispiel GmbH",
+      "message": "Kurz Ihr Anliegen…",
+      "email": "max@example.com"
+    },
+    "actions": {
+      "send": "Senden"
+    },
+    "feedback": {
+      "success": "Danke! Ich melde mich in Kürze.",
+      "error": "Ups – bitte erneut versuchen."
+    }
+  }
+}

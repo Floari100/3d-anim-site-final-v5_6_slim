@@ -1,0 +1,189 @@
+{
+  "deliverableNames": {
+    "mp4": "MP4 (H.264)",
+    "prores": "ProRes",
+    "alpha": "with Alpha",
+    "stills": "stills"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "work": "Portfolio",
+    "contact": "Contact",
+    "quote": "Request project"
+  },
+  "hero": {
+    "title": "Visual Effects & 3D Animation",
+    "subtitle": "Cinematic 3D for brands, products and creators — precise timelines, transparent pricing, clean hand-offs. From concept & styleframes to final render."
+  },
+  "cta": {
+    "quote": "Get a quote",
+    "portfolio": "Portfolio"
+  },
+  "final": {
+    "title": "Ready to start?",
+    "text": "Tell me your goal and share one or two references — the quote wizard instantly shows a price range. I’ll follow up with a concrete estimate and next steps."
+  },
+  "stripes": {
+    "s1": {
+      "title": "Focus areas",
+      "b1": "Compositing|Roto/Paint, keying, matchmove, CG integration",
+      "b2": "Animation|2D/3D animation, motion design, explainers",
+      "b3": "Rendering & lighting|Look dev, lighting TD, shot finishing"
+    },
+    "s2": {
+      "title": "Product demos",
+      "b1": "E-commerce & launch visuals|Make products tangible in photoreal quality",
+      "b2": "Logo reveals|Clear, punchy, on-brand in 6–12 seconds",
+      "b3": "Social cutdowns|Square/vertical, captions, snippets"
+    },
+    "s3": {
+      "title": "Workflow",
+      "b1": "Kickoff & script|Goals, audience, tone, assets",
+      "b2": "Styleframes & animatic|Approvals, iterations clearly scoped",
+      "b3": "Production & delivery|Sound, formats, clean hand-off"
+    }
+  },
+  "quotePage": {
+    "title": "Request a project",
+    "subtitle": "Answer a few questions — I’ll follow up with an estimate and next steps."
+  },
+  "qw": {
+    "steps": [
+      "Project",
+      "Details",
+      "Contact",
+      "Summary"
+    ],
+    "labels": {
+      "useCase": "Purpose / Use case",
+      "duration": "Duration (seconds)",
+      "complexity": "Complexity",
+      "deadline": "Deadline (weeks)",
+      "hasVoiceOver": "Voice-over needed?",
+      "includeMusic": "Add music?",
+      "deliverables": "Deliverables / formats",
+      "references": "References (links, moodboard) — optional",
+      "name": "Name",
+      "email": "Email",
+      "company": "Company (optional)",
+      "message": "Message (optional)"
+    },
+    "booleans": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "useCases": {
+      "product_demo": "Product demo",
+      "logo_reveal": "Logo reveal",
+      "explainer": "Explainer",
+      "ad": "Ad",
+      "other": "Other"
+    },
+    "complexities": {
+      "basic": "Basic",
+      "advanced": "Advanced",
+      "cinematic": "Cinematic"
+    },
+    "buttons": {
+      "back": "Back",
+      "next": "Next",
+      "send": "Send request"
+    },
+    "estimate": {
+      "label": "Estimate",
+      "note": "incl. rush factors & extras · non-binding",
+      "currency": "CHF"
+    },
+    "summary": {
+      "check": "Please review briefly — then you can send.",
+      "project": "Project",
+      "contact": "Contact",
+      "formats": "Formats"
+    }
+  },
+  "servicesPage": {
+    "title": "Services",
+    "intro": "From idea to final render: 3D animation for brands, products and creators.",
+    "cards": [
+      {
+        "title": "Product demo",
+        "bullets": [
+          "Modeling/materials",
+          "Lighting/render",
+          "Editing & branding"
+        ]
+      },
+      {
+        "title": "Explainer",
+        "bullets": [
+          "Storyboard & script",
+          "Styleframes/animatic",
+          "VO & music"
+        ]
+      },
+      {
+        "title": "Logo reveal",
+        "bullets": [
+          "Simulation/FX",
+          "Sound design",
+          "Multiple formats"
+        ]
+      },
+      {
+        "title": "Social cutdowns",
+        "bullets": [
+          "Square/vertical",
+          "Captions/subtitles",
+          "Optimized lengths"
+        ]
+      },
+      {
+        "title": "Event intro",
+        "bullets": [
+          "Opener/outro",
+          "Branding",
+          "Audio sync"
+        ]
+      },
+      {
+        "title": "3D exploded views",
+        "bullets": [
+          "Teardown sequences",
+          "Annotations",
+          "Tech look"
+        ]
+      }
+    ]
+  },
+  "workPage": {
+    "title": "Portfolio",
+    "intro": "A selection of recent work. I can share more examples tailored to your project on request."
+  },
+  "contactPage": {
+    "title": "Contact",
+    "intro": "Tell me your goal — I usually reply within 24 hours.",
+    "emailNote": "Until the form is connected: you@domain.com"
+  },
+  "contactForm": {
+    "fields": {
+      "name": "Name",
+      "company": "Company",
+      "message": "Message",
+      "email": "Email"
+    },
+    "placeholders": {
+      "name": "John Doe",
+      "company": "Example Ltd",
+      "message": "Briefly describe your request…",
+      "email": "your@email.com"
+    },
+    "actions": {
+      "send": "Send"
+    },
+    "feedback": {
+      "success": "Thanks! I’ll get back to you soon.",
+      "error": "Oops — please try again."
+    }
+  }
+}

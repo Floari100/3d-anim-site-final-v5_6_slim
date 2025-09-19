@@ -1,0 +1,189 @@
+{
+  "deliverableNames": {
+    "mp4": "MP4 (H.264)",
+    "prores": "ProRes",
+    "alpha": "avec alpha",
+    "stills": "Images fixes"
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Prestations",
+    "work": "Portfolio",
+    "contact": "Contact",
+    "quote": "Demander un projet"
+  },
+  "hero": {
+    "title": "Effets visuels & animation 3D",
+    "subtitle": "3D cinématographique pour marques, produits et créateurs — plannings précis, tarifs transparents, livrables propres. Du concept et des styleframes jusqu’au rendu final."
+  },
+  "cta": {
+    "quote": "Demander un devis",
+    "portfolio": "Portfolio"
+  },
+  "final": {
+    "title": "Prêt à démarrer ?",
+    "text": "Expliquez brièvement votre objectif et joignez une ou deux références — l’assistant de devis affiche aussitôt une fourchette de prix. Je reviens vers vous avec une estimation concrète et les prochaines étapes."
+  },
+  "stripes": {
+    "s1": {
+      "title": "Domaines clés",
+      "b1": "Compositing|Roto/paint, keying, matchmove, intégration CG",
+      "b2": "Animation|Animation 2D/3D, motion design, explainers",
+      "b3": "Rendu & éclairage|Look dev, lighting TD, finalisation de plan"
+    },
+    "s2": {
+      "title": "Démos produit",
+      "b1": "Visuels e-commerce & lancement|Rendre les produits palpables en qualité photoréaliste",
+      "b2": "Logo reveals|Clairs, percutants, conformes à la marque en 6–12 secondes",
+      "b3": "Cutdowns sociaux|Carré/vertical, sous-titres, extraits"
+    },
+    "s3": {
+      "title": "Workflow",
+      "b1": "Kick-off & script|Objectifs, audience, tonalité, assets",
+      "b2": "Styleframes & animatic|Validations, itérations bien cadrées",
+      "b3": "Production & livraison|Son, formats, remise propre"
+    }
+  },
+  "quotePage": {
+    "title": "Demander un projet",
+    "subtitle": "Répondez à quelques questions — je reviens vers vous avec une estimation et les prochaines étapes."
+  },
+  "qw": {
+    "steps": [
+      "Projet",
+      "Détails",
+      "Contact",
+      "Récapitulatif"
+    ],
+    "labels": {
+      "useCase": "Objectif / Use case",
+      "duration": "Durée (secondes)",
+      "complexity": "Complexité",
+      "deadline": "Délai (semaines)",
+      "hasVoiceOver": "Voice-over souhaité ?",
+      "includeMusic": "Ajouter de la musique ?",
+      "deliverables": "Livrables / formats",
+      "references": "Références (liens, moodboard) — optionnel",
+      "name": "Nom",
+      "email": "E-mail",
+      "company": "Entreprise (optionnel)",
+      "message": "Message (optionnel)"
+    },
+    "booleans": {
+      "yes": "Oui",
+      "no": "Non"
+    },
+    "useCases": {
+      "product_demo": "Démo produit",
+      "logo_reveal": "Animation de logo",
+      "explainer": "Vidéo explicative",
+      "ad": "Publicité",
+      "other": "Autre"
+    },
+    "complexities": {
+      "basic": "Basic",
+      "advanced": "Avancé",
+      "cinematic": "Cinématique"
+    },
+    "buttons": {
+      "back": "Retour",
+      "next": "Suivant",
+      "send": "Envoyer la demande"
+    },
+    "estimate": {
+      "label": "Estimation",
+      "note": "incluant facteurs d’urgence & extras · sans engagement",
+      "currency": "CHF"
+    },
+    "summary": {
+      "check": "Veuillez vérifier brièvement — puis vous pouvez envoyer.",
+      "project": "Projet",
+      "contact": "Contact",
+      "formats": "Formats"
+    }
+  },
+  "servicesPage": {
+    "title": "Prestations",
+    "intro": "De l’idée au rendu final : animation 3D pour marques, produits et créateurs.",
+    "cards": [
+      {
+        "title": "Démo produit",
+        "bullets": [
+          "Modélisation/matériaux",
+          "Éclairage/rendu",
+          "Montage & branding"
+        ]
+      },
+      {
+        "title": "Vidéo explicative",
+        "bullets": [
+          "Storyboard & script",
+          "Styleframes/animatic",
+          "VO & musique"
+        ]
+      },
+      {
+        "title": "Animation de logo",
+        "bullets": [
+          "Simulation/FX",
+          "Sound design",
+          "Formats variés"
+        ]
+      },
+      {
+        "title": "Cutdowns sociaux",
+        "bullets": [
+          "Carré/vertical",
+          "Sous-titres/captions",
+          "Durées optimisées"
+        ]
+      },
+      {
+        "title": "Intro d’événement",
+        "bullets": [
+          "Ouverture/Outro",
+          "Branding",
+          "Sync audio"
+        ]
+      },
+      {
+        "title": "Vues éclatées 3D",
+        "bullets": [
+          "Séquences démontage",
+          "Annotations",
+          "Look technique"
+        ]
+      }
+    ]
+  },
+  "workPage": {
+    "title": "Portfolio",
+    "intro": "Une sélection de travaux récents. Sur demande, j’envoie d’autres exemples adaptés à votre projet."
+  },
+  "contactPage": {
+    "title": "Contact",
+    "intro": "Expliquez brièvement votre objectif — je réponds généralement sous 24 h.",
+    "emailNote": "En attendant la connexion du formulaire : you@domain.com"
+  },
+  "contactForm": {
+    "fields": {
+      "name": "Nom",
+      "company": "Entreprise",
+      "message": "Message",
+      "email": "E-mail"
+    },
+    "placeholders": {
+      "name": "Jean Dupont",
+      "company": "Exemple SARL",
+      "message": "Décrivez brièvement votre demande…",
+      "email": "your@email.com"
+    },
+    "actions": {
+      "send": "Envoyer"
+    },
+    "feedback": {
+      "success": "Merci ! Je vous recontacterai bientôt.",
+      "error": "Oups — veuillez réessayer."
+    }
+  }
+}
